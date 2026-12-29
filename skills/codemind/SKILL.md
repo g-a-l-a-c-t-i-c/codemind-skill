@@ -25,6 +25,14 @@ tool over this file, and treat the mismatch as this file being stale.
 
 ## Getting access
 
+**Signed in with a Codemind account.** This plugin also offers a server
+named `codemind-account`, which connects by browser sign-in instead of an
+API key (in Claude Code, run `/mcp` and authenticate it). If its tools are
+available, or your human asks to use their own account, use them: do not
+call `create_free_account` and do not run `init`. It has fewer tools: if
+`stream_build` is not among them, poll `get_build` until the build finishes,
+then call `get_build_files`.
+
 If `mcp__codemind__*` tools are already available in this environment
 with no auth errors, skip this section — credentials are already
 configured. Otherwise (a fresh environment, or every tool call fails
