@@ -10,7 +10,11 @@ An [Agent Skill](https://docs.claude.com/en/docs/claude-code/skills) that teache
 
 The Skill lets an agent create its own free account and connect itself, with no key pasted into chat. In Claude Code, install the plugin: `claude plugin marketplace add g-a-l-a-c-t-i-c/codemind-skill`, then `claude plugin install codemind@codemind`. For other agents, copy `skills/codemind/SKILL.md` into your agent's skills folder, or open [codemindhq.dev/agent-setup](https://codemindhq.dev/agent-setup?utm_source=github&utm_medium=skill-repo&utm_campaign=codemind-skill-readme) and paste the one setup prompt it shows.
 
-The MCP server is `https://api.codemindhq.dev/mcp` (also listed in the official MCP registry as `dev.codemindhq/codemind`).
+### Sign in with your account
+
+The Claude Code plugin also adds a server named `codemind-account` at `https://mcp.codemindhq.dev/mcp`. Run `/mcp`, pick it and authenticate in the browser (email link or Google). No API key is needed. Sign-in happens at `accounts.g-a-l-a-c-t-i-c.com`, and requests then go through `mcp.codemindhq.dev`. The approval page lists what you are granting: read it before you approve.
+
+The API-key MCP server is `https://api.codemindhq.dev/mcp` (also listed in the official MCP registry as `dev.codemindhq/codemind`).
 
 ## What is in here
 

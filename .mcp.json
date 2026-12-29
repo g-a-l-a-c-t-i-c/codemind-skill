@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codemind-account": {
+      "type": "http",
+      "url": "https://mcp.codemindhq.dev/mcp"
+    }
+  }
+}
